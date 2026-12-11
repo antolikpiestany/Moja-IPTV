@@ -100,6 +100,8 @@ http://88.212.15.50/live/test_filmbox_plus_atk_1200/playlist.m3u8
 http://88.212.15.50/live/test_seznam_tv_atktv/playlist.m3u8
 #EXTINF:-1 tvg-id="Film+.cz" tvg-name="Film+" tvg-logo="https://raw.githubusercontent.com/antolikpiestany/Moja-IPTV/main/Loga%20Kanalov/5198.png", FILM+
 http://88.212.15.50/live/test_film_plus_25p/playlist.m3u8
+#EXTINF:-1 tvg-id="Story4.cz" tvg-name="Story4" tvg-logo="https://raw.githubusercontent.com/antolikpiestany/Moja-IPTV/main/Loga%20Kanalov/Story4.png", Story4
+http://88.212.7.14/live/story_4_cze_atk/index.m3u8
 #EXTINF:-1 tvg-id="Epic.Drama.cz" tvg-name="Epic Drama" tvg-logo="https://raw.githubusercontent.com/antolikpiestany/Moja-IPTV/main/Loga%20Kanalov/Viasat_Epic_Drama_2026.png", Epic Drama
 http://88.212.15.50/live/test_epic_drama_atk_tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Film.Europe.cz" tvg-name="Film Europe" tvg-logo="https://www.sms.cz/kategorie/televize/bmp/loga/velka/filmeurope.png", Film Europe
@@ -204,6 +206,8 @@ http://88.212.15.50/live/test_ct_sport_hevc_25p/playlist.m3u8
 http://88.212.15.50/live/test_joj_sport_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="JOJ.Šport.2.cz" tvg-name="JOJ ŠPORT" tvg-logo="https://i.imgur.com/KirqaU4.png", JOJ Šport 2
 http://88.212.15.50/live/joj_sport_2_avc/index.m3u8
+#EXTINF:-1 tvg-id="Prima.sport.cz" tvg-name="Prima sport" tvg-logo="https://raw.githubusercontent.com/antolikpiestany/Moja-IPTV/main/Loga%20Kanalov/PrimaSport.png", Prima Sport
+http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/prima_sport/live_mq?offsetSeconds=0
 #EXTINF:-1 tvg-id="Nova.Sport.1.cz" tvg-name="Nova.Sport.1" tvg-logo="https://i.imgur.com/w8k0Lbg.png", NOVA SPORT 1
 http://103.175.129.95:80/n12mtmgc919/ZCJQH7K/220311
 #EXTINF:-1 tvg-id="Nova.Sport.2.cz" tvg-name="Nova.Sport.2" tvg-logo="https://i.imgur.com/Xdc5JTE.png", NOVA SPORT 2
@@ -222,6 +226,8 @@ http://88.212.15.50/live/test_arenasport/playlist.m3u8
 http://88.212.15.50/live/test_arenasport_dva/playlist.m3u8
 #EXTINF:-1 tvg-id="Lux.cz" tvg-name="Lux" tvg-logo="https://www.tvlux.sk/media/2023/10/652f9ed739018103555424_televizia-lux_biele-priehladne.png", LUX
 http://stream.tvlux.sk/luxtv/luxtv-livestream/playlist.m3u8	
+#EXTINF:-1 tvg-id="LifeTV.cz" tvg-name="LifeTV" tvg-logo="https://i.imgur.com/jO8kAY2.png", LifeTV
+https://lifetv.mpks.sk/s.m3u8
 #EXTINF:-1 tvg-id="Noe.cz" tvg-name="Noe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Noe-logo-2016.png/500px-Noe-logo-2016.png", Noe
 http://88.212.15.50/live/test_noe_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="TV.OSEM.cz" tvg-name="TVOSEM" tvg-logo="https://i.imgur.com/Z7URrp1.png", TV8
