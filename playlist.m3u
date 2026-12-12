@@ -101,7 +101,7 @@ http://88.212.15.50/live/test_seznam_tv_atktv/playlist.m3u8
 #EXTINF:-1 tvg-id="Film+.cz" tvg-name="Film+" tvg-logo="https://raw.githubusercontent.com/antolikpiestany/Moja-IPTV/main/Loga%20Kanalov/5198.png", FILM+
 http://88.212.15.50/live/test_film_plus_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="Story4.cz" tvg-name="Story4" tvg-logo="https://raw.githubusercontent.com/antolikpiestany/Moja-IPTV/main/Loga%20Kanalov/Story4.png", Story4
-http://88.212.7.14/live/story_4_cze_atk/index.m3u8
+http://88.212.15.50/live/story_4_cze_atk/index.m3u8
 #EXTINF:-1 tvg-id="Epic.Drama.cz" tvg-name="Epic Drama" tvg-logo="https://raw.githubusercontent.com/antolikpiestany/Moja-IPTV/main/Loga%20Kanalov/Viasat_Epic_Drama_2026.png", Epic Drama
 http://88.212.15.50/live/test_epic_drama_atk_tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Film.Europe.cz" tvg-name="Film Europe" tvg-logo="https://www.sms.cz/kategorie/televize/bmp/loga/velka/filmeurope.png", Film Europe
